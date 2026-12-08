@@ -23,6 +23,4 @@ A 3D skateboard model designed and assembled using Onshape, a cloud-based comput
 
 **Project Preview:**
 
-View the CAD Model
-Open the Skateboard Model in Onshape
-https://cad.onshape.com/documents/2e2561282f31b96dcb37d036/w/c90f5652ce3ad39e2d02efdc/e/8fb837291f9051734eb24bd8
+[Open in Onshape](https://cad.onshape.com/documents/2e2561282f31b96dcb37d036/w/c90f5652ce3ad39e2d02efdc/e/8fb837291f9051734eb24bd8) (Onshape account required)
