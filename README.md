@@ -25,4 +25,4 @@ I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided de
 
 
 **Fall 2026 update** <br>
-In Fall 2026 I added this project to GitHub and used an AI assistant to help put this page together. The 3D model is my own work.
+In Fall 2026 I archived this project onto GitHub, using an AI assistant for formatting and writing help. The 3D model is my own work.
