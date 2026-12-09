@@ -8,14 +8,14 @@ I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided de
 
 <img width="640" height="640" alt="Onshape_Skateboard" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" />
 
-**Model Components:**
+**Model Components**
 
--Deck: the main board <br>
--Wheels: each one modeled on its own <br>
--Bearings: inside the wheels <br>
--Axles: connect the wheels to the deck <br>
+-Deck, the main board <br>
+-Wheels, each one modeled on its own <br>
+-Bearings, inside the wheels <br>
+-Axles, which connect the wheels to the deck <br>
 
-**What I learned:**
+**What I learned**
 
 -3D modeling in Onshape <br>
 -Designing separate mechanical parts <br>
