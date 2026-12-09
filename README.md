@@ -22,3 +22,7 @@ I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided de
 -Keeping measurements in proportion <br>
 -Putting parts together into a full assembly <br>
 -Picturing a design in 3D <br>
+
+
+**December 2026 update** <br>
+In December 2026 I added this project to GitHub and used an AI assistant to help put this page together. The 3D model is my own work.
