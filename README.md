@@ -1,6 +1,4 @@
-__**Skateboard CAD Model | Onshape**__
-
-**Project Overview**
+# Skateboard CAD Model
 
 I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided design) program that runs in the browser. I made it for my intro to engineering class in spring 2025. I modeled each part separately, kept the sizes in proportion to a real skateboard, and put the parts together into one assembly.
 
@@ -8,7 +6,7 @@ I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided de
 
 <img width="640" height="640" alt="Onshape_Skateboard" src="https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1" />
 
-**Model Components**
+**The parts**
 
 -Deck, the main board <br>
 -Wheels, each one modeled on its own <br>
