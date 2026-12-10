@@ -1,6 +1,6 @@
 # Skateboard CAD Model
 
-I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided design) program that runs in the browser. I made it for my intro to engineering class in spring 2025. I modeled each part separately, kept the sizes in proportion to a real skateboard, and put the parts together into one assembly.
+I designed and assembled this 3D skateboard in Onshape, a CAD (computer-aided design) program that runs in the browser. I made it in spring 2025 for Intro to Engineering, the engineering class in the FHPS STEM Academy. The STEM Academy is a district-wide program that combines biology, geometry and engineering. The skateboard is one of several 3D models I made that year. I modeled each part separately, kept the sizes in proportion to a real skateboard, and put the parts together into one assembly.
 
 [Open in Onshape](https://cad.onshape.com/documents/2e2561282f31b96dcb37d036/w/c90f5652ce3ad39e2d02efdc/e/8fb837291f9051734eb24bd8) (Onshape account required)
 
